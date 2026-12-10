@@ -1,0 +1,70 @@
+{
+
+ /* Hope you like it! :>
+ (You can delete this whenever, just dont delete the graph at the start if youre new!) */
+  
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "nixos.txt",
+    "color": {
+      "1": "#5277C3"
+    },
+
+    "padding": {
+      "top": 2,
+      "right": 6,
+      "left": 3
+    }
+  },
+
+  "display": {
+    "separator": " "
+
+  },
+
+  "modules": [
+    "break",
+    "break",
+
+    {
+      "type": " ",
+      "keyWidth": 10,
+      "color": "#2C2D2D"
+    },
+
+    "break",
+
+    {
+      "type": "os",
+      "key": " ",
+      "keyColor": "#c4a7e7", "color": "#2C2D2D",
+      "format": "/bin/ksh"
+    },
+
+    "break",
+
+    {
+      "type": "DE",
+      "format": " xfce",
+      "key": " ",
+      "keyColor": "#c4a7e7",
+      "color": "#2C2D2D"
+
+    },
+
+    "break",
+
+    {
+      "type": "uptime",
+      "key": " ",
+      "keyColor": "#c4a7e7",
+      "color": "#2C2D2D"
+    },
+
+
+    "break",
+    "break",
+    "break"
+
+  ]
+}
