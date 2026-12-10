@@ -25,19 +25,16 @@
  peaclock
 
   ];
-
-# KdeConnect
- programs.kdeconnect = {
-   enable = true;
-   package = pkgs.valent;
- };
  
 # Activate Bluetooth
-hardware.bluetooth = {
-  enable = true;
-  powerOnBoot = false;
-};
+# hardware.bluetooth = {
+# enable = true;
+# powerOnBoot = false;
+# };  (if you want to enable bluetooth take off the #'s and remove this part in brackets)
 
 # Enable Bluetooth GUI
-services.blueman.enable = true;
+# services.blueman.enable = true; (same for this, its the gui that i use, you chose if you want it tho :>)
 
+
+
+# . . .
