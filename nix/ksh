@@ -1,7 +1,6 @@
 # for those who specifically want ksh, since i use that, and if youre new to try it out, just type this and add this
 # in your configuration.nix , right under environment.systemPackages
 
-
 vim
 git
 kitty
